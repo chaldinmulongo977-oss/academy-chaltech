@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formations - Chaltech Academy</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/supabase.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+color:#38bdf8;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+color:#cbd5e1;
+}
+
+.formations{
+padding:50px 8%;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#38bdf8;
+margin-bottom:15px;
+}
+
+.card ul{
+margin-left:20px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.resources{
+padding:60px 8%;
+background:#111827;
+}
+
+.resources h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.resource-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.resource{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>CHALTECH ACADEMY</h1>
+</header>
+
+<section class="hero">
+<h2>Nos Formations</h2>
+<p>
+Apprenez les compétences numériques les plus demandées du marché.
+</p>
+</section>
+
+<section class="formations">
+
+<div class="grid">
+
+<div class="card">
+<h3>💻 Développement Web</h3>
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript</li>
+<li>PHP 8</li>
+<li>Laravel</li>
+<li>React JS</li>
+<li>API REST</li>
+</ul>
+<a href="#" class="btn">Commencer</a>
+</div>
+
+<div class="card">
+<h3>📱 Développement Mobile</h3>
+<ul>
+<li>Flutter</li>
+<li>Dart</li>
+<li>Android Studio</li>
+<li>Firebase</li>
+<li>API Mobile</li>
+<li>Publication Play Store</li>
+</ul>
+<a href="#" class="btn">Commencer</a>
+</div>
+
+<div class="card">
+<h3>🤖 Intelligence Artificielle</h3>
+<ul>
+<li>Prompt Engineering</li>
+<li>OpenAI API</li>
+<li>Gemini API</li>
+<li>Chatbots IA</li>
+<li>Machine Learning</li>
+<li>Automatisation</li>
+</ul>
+<a href="#" class="btn">Commencer</a>
+</div>
+
+<div class="card">
+<h3>🛡️ Cybersécurité</h3>
+<ul>
+<li>Réseaux</li>
+<li>Sécurité Web</li>
+<li>Linux</li>
+<li>Tests de sécurité</li>
+<li>Protection des données</li>
+</ul>
+<a href="#" class="btn">Commencer</a>
+</div>
+
+<div class="card">
+<h3>🗄️ Bases de Données</h3>
+<ul>
+<li>MySQL</li>
+<li>PostgreSQL</li>
+<li>Supabase</li>
+<li>MongoDB</li>
+<li>Modélisation UML</li>
+</ul>
+<a href="#" class="btn">Commencer</a>
+</div>
+
+<div class="card">
+<h3>☁️ Cloud Computing</h3>
+<ul>
+<li>GitHub</li>
+<li>Vercel</li>
+<li>Netlify</li>
+<li>Docker</li>
+<li>Déploiement Web</li>
+</ul>
+<a href="#" class="btn">Commencer</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="resources">
+
+<h2>📚 Ressources Incluses</h2>
+
+<div class="resource-grid">
+
+<div class="resource">
+<h3>🎥 Vidéos HD</h3>
+<p>Cours vidéo détaillés.</p>
+</div>
+
+<div class="resource">
+<h3>📄 PDF</h3>
+<p>Supports de cours téléchargeables.</p>
+</div>
+
+<div class="resource">
+<h3>📝 Exercices</h3>
+<p>Travaux pratiques et exercices.</p>
+</div>
+
+<div class="resource">
+<h3>🚀 Projets</h3>
+<p>Projets réels guidés.</p>
+</div>
+
+<div class="resource">
+<h3>❓ Quiz</h3>
+<p>Évaluation des connaissances.</p>
+</div>
+
+<div class="resource">
+<h3>🏆 Certificats</h3>
+<p>Certificat de fin de formation.</p>
+</div>
+
+<div class="resource">
+<h3>👨‍🏫 Mentorat</h3>
+<p>Accompagnement personnalisé.</p>
+</div>
+
+<div class="resource">
+<h3>💬 Communauté</h3>
+<p>Groupe WhatsApp et support.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Chaltech Academy - Formation en ligne et en présentiel
+</footer>
+
+</body>
+</html>
+

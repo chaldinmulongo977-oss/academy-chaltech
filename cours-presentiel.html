@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formations en Présentiel - Chaltech Academy</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/supabase.min.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">CHALTECH ACADEMY</div>
+  <nav class="desktop-nav">
+    <a href="index.html">Accueil</a>
+    <a href="formations.html">Formations</a>
+    <a href="cours-en-ligne.html">En ligne</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  <nav class="mobile-nav" aria-hidden="true">
+    <a href="index.html">Accueil</a>
+    <a href="formations.html">Formations</a>
+    <a href="cours-en-ligne.html">En ligne</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+
+<h1>Formation en Présentiel</h1>
+
+<p>
+Apprenez directement avec nos formateurs dans un environnement professionnel et pratique.
+</p>
+
+<a href="#inscription" class="btn">
+S'inscrire Maintenant
+</a>
+
+</section>
+
+<section class="section">
+
+<h2>Nos Formations Présentielles</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>💻 Développement Web</h3>
+<p>
+HTML, CSS, JavaScript, PHP, Laravel et création de projets réels.
+</p>
+</div>
+
+<div class="card">
+<h3>📱 Développement Mobile</h3>
+<p>
+Flutter, Android Studio, Firebase et publication d'applications.
+</p>
+</div>
+
+<div class="card">
+<h3>🤖 Intelligence Artificielle</h3>
+<p>
+Prompt Engineering, API OpenAI, Chatbots et automatisation.
+</p>
+</div>
+
+<div class="card">
+<h3>🛡️ Cybersécurité</h3>
+<p>
+Sécurité informatique, Linux et protection des systèmes.
+</p>
+</div>
+
+<div class="card">
+<h3>🗄️ Base de Données</h3>
+<p>
+MySQL, PostgreSQL, Supabase et modélisation UML.
+</p>
+</div>
+
+<div class="card">
+<h3>☁️ Cloud & DevOps</h3>
+<p>
+Git, GitHub, Docker, Vercel et déploiement professionnel.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section avantages">
+
+<h2>Pourquoi choisir le Présentiel ?</h2>
+
+<ul>
+<li>✅ Formateurs expérimentés</li>
+<li>✅ Travaux pratiques en salle</li>
+<li>✅ Accompagnement personnalisé</li>
+<li>✅ Exercices et projets réels</li>
+<li>✅ Réseau professionnel</li>
+<li>✅ Certificat de fin de formation</li>
+<li>✅ Assistance après la formation</li>
+</ul>
+
+</section>
+
+<section class="section inscription" id="inscription">
+
+	<h2>Inscription Présentielle</h2>
+
+	<form class="form" id="inscriptionForm" novalidate>
+
+		<label for="fullname" class="sr-only">Nom complet</label>
+		<input id="fullname" name="fullname" type="text" placeholder="Nom complet" required>
+
+		<label for="email" class="sr-only">Adresse Email</label>
+		<input id="email" name="email" type="email" placeholder="Adresse Email" required>
+
+		<label for="tel" class="sr-only">Téléphone</label>
+		<input id="tel" name="phone" type="tel" placeholder="Téléphone" required>
+
+		<label for="formation" class="sr-only">Choisir une formation</label>
+		<select id="formation" name="formation" required>
+			<option value="">Choisir une formation</option>
+			<option>Développement Web</option>
+			<option>Développement Mobile</option>
+			<option>Intelligence Artificielle</option>
+			<option>Cybersécurité</option>
+			<option>Base de Données</option>
+			<option>Cloud & DevOps</option>
+		</select>
+
+		<label for="message" class="sr-only">Votre message</label>
+		<textarea id="message" name="message" rows="5" placeholder="Votre message"></textarea>
+
+		<button type="submit">Envoyer l'inscription</button>
+
+	</form>
+
+</section>
+
+<footer>
+  <h3>CHALTECH ACADEMY</h3>
+  <p>📱 WhatsApp : +243 849 291 889</p>
+  <p>📧 Email : chaldinmulongo977@gmail.com</p>
+  <p>© 2026 Tous droits réservés</p>
+</footer>
+<script src="config/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
+

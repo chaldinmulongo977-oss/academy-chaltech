@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificats - Chaltech Academy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    background:#020617;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    color:#cbd5e1;
+}
+
+/* CERTIFICATS */
+
+.certificats{
+    padding:60px 8%;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:20px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+/* VERIFICATION */
+
+.verification{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.verification h2{
+    margin-bottom:20px;
+}
+
+.verification input{
+    width:300px;
+    max-width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+}
+
+.verification button{
+    padding:15px 25px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+#resultat{
+    margin-top:20px;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+<body>
+
+<script src="config/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js" defer></script>
+<script src="js/app.js" defer></script>
+
+<header>
+    <h1>CHALTECH ACADEMY</h1>
+</header>
+
+<section class="hero">
+    <h2>Certificats Professionnels</h2>
+    <p>
+        Obtenez un certificat reconnu après chaque formation.
+    </p>
+</section>
+
+<section class="certificats">
+
+<div class="grid">
+
+<div class="card">
+<h3>Développement Web</h3>
+<p>HTML, CSS, JavaScript, PHP, Laravel.</p>
+<a href="#" class="btn">Voir le certificat</a>
+</div>
+
+<div class="card">
+<h3>Développement Mobile</h3>
+<p>Flutter, Android, Firebase.</p>
+<a href="#" class="btn">Voir le certificat</a>
+</div>
+
+<div class="card">
+<h3>Intelligence Artificielle</h3>
+<p>Machine Learning et IA Générative.</p>
+<a href="#" class="btn">Voir le certificat</a>
+</div>
+
+<div class="card">
+<h3>Cybersécurité</h3>
+<p>Sécurité réseau et Ethical Hacking.</p>
+<a href="#" class="btn">Voir le certificat</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="verification">
+
+<h2>Vérifier un Certificat</h2>
+
+<input
+type="text"
+id="code"
+placeholder="Ex: CHALTECH-2026-001">
+
+<button onclick="verifierCertificat()">
+Vérifier
+</button>
+
+<div id="resultat"></div>
+
+</section>
+
+<footer>
+© 2026 Chaltech Academy - Tous droits réservés.
+</footer>
+
+<script>
+
+function verifierCertificat(){
+
+let code =
+document.getElementById("code").value;
+
+let resultat =
+document.getElementById("resultat");
+
+if(code === "CHALTECH-2026-001"){
+
+resultat.innerHTML =
+"✅ Certificat valide - Développement Web";
+
+}else{
+
+resultat.innerHTML =
+"❌ Certificat introuvable";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
+
